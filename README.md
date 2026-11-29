@@ -197,8 +197,3 @@ Không triển khai đăng nhập thật trên HTTP Public IP. Nếu chưa có H
 
 Mẫu Basic Auth trực tiếp sang On-Premises trước đây đã được thay thế. Không để bất kỳ proxy API nội bộ nào đi vòng qua gateway RBAC.
 
-## Kết quả kiểm tra bàn giao
-
-Ngày **02/11/2026**, đã chạy thành công **45 kiểm thử backend, 27 kiểm thử trình duyệt và 8 kiểm thử data service**; kiểm tra cú pháp JavaScript và biên dịch Python đều đạt. Đã kiểm tra sáu màn hình cũ tại 320–1920 px, login/admin trên mobile, đối chiếu ảnh giao diện và các tài khoản có quyền khác nhau.
-
-Đăng nhập/RBAC được kiểm thử với FastAPI/SQLite thật trên localhost; API On-Premises LIVE dùng fixture. Chưa SSH, đổi Nginx hoặc triển khai đăng nhập lên EC2 đang chạy. Cấu hình Nginx/TLS/systemd cần nghiệm thu trên Ubuntu theo hướng dẫn trước khi dùng tài khoản thật qua Internet.
