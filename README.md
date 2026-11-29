@@ -137,7 +137,7 @@ Public Internet không truy cập trực tiếp SQLite, FastAPI TV2 hoặc đị
 | KT2 | Máy ngoài vùng không đọc dữ liệu nội bộ; API key sai/thiếu bị từ chối | **PASS có điều kiện**; cần bằng chứng firewall TV2 |
 | KT3 | Ngắt liên kết, nối lại và đối chiếu dữ liệu sau phục hồi | **Chưa đóng**; chưa diễn tập ngắt/reconnect WireGuard production |
 
-Phân công minh chứng: SV1 phụ trách phân loại và kiến trúc; SV2 phụ trách TV2/FastAPI/SQLite/WireGuard; SV3 phụ trách triển khai và backup/restore; SV4 phụ trách kiểm thử mất liên kết và phân quyền. Chi tiết vận hành, checklist và bằng chứng nằm trong [README bàn giao đầy đủ](README_PROJECT_HANDOFF.md).
+Phân công minh chứng: SV1 phụ trách phân loại và kiến trúc; SV2 phụ trách TV2/FastAPI/SQLite/WireGuard; SV3 phụ trách triển khai và backup/restore; SV4 phụ trách kiểm thử mất liên kết và phân quyền. Chi tiết vận hành, checklist và bằng chứng nằm trong [README bàn giao đầy đủ](docs/README_PROJECT_HANDOFF.md).
 
 **Câu hỏi bảo vệ:** Đặt dữ liệu tại nội bộ không tự động làm hệ thống an toàn hơn. An toàn còn phụ thuộc WireGuard, firewall, API Key, RBAC, CSRF, IAM tối thiểu, backup có kiểm tra, giám sát và diễn tập khôi phục.
 

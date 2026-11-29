@@ -812,34 +812,25 @@ Không dùng `git reset --hard`, `rm -rf` hoặc ghi đè rộng nếu chưa xá
 
 ### Tài liệu TV1
 
-- [Kiến trúc](outputs/docs/tv1/01-ARCHITECTURE.md)
-- [Trạng thái triển khai](outputs/docs/tv1/02-DEPLOYMENT-STATUS.md)
-- [Ma trận RBAC](outputs/docs/tv1/03-RBAC-MATRIX.md)
-- [Backup và restore](outputs/docs/tv1/04-BACKUP-RESTORE.md)
-- [Audit bảo mật](outputs/docs/tv1/05-SECURITY-AUDIT.md)
-- [Kết quả kiểm thử](outputs/docs/tv1/06-TEST-RESULTS.md)
-- [Ước tính chi phí](outputs/docs/tv1/07-COST-ESTIMATE.md)
-- [Runbook vận hành](outputs/docs/tv1/08-OPERATIONS-RUNBOOK.md)
-- [Changelog](outputs/docs/tv1/09-CHANGELOG.md)
-- [Việc còn lại](outputs/docs/tv1/10-REMAINING-ISSUES.md)
-- [Nghiệm thu backup TV2](outputs/docs/tv1/11-NGHIEM-THU-BACKUP-TV2.md)
+- [Phân tích source và kiến trúc](tv1/INVENTORY_SOURCE_ANALYSIS.md)
+- [Triển khai tính năng tồn kho](tv1/INVENTORY_FEATURE_IMPLEMENTATION.md)
+- [Ma trận RBAC](tv1/INVENTORY_RBAC_MATRIX.md)
+- [Kiểm thử tồn kho](tv1/INVENTORY_TEST_RESULTS.md)
+- [Kịch bản demo/kiểm thử](tv1/DEMO_TEST_SCRIPTS.md)
+- [Monitoring](tv1/MONITORING_IMPLEMENTATION.md)
+- [Doanh thu](tv1/REVENUE_IMPLEMENTATION.md)
+- [Handoff TV2](tv1/INVENTORY_TV2_HANDOFF.md)
+- [Triển khai tồn kho](tv1/INVENTORY_DEPLOYMENT.md)
+- [Auth/RBAC và HTTPS](AUTH-RBAC.md)
 
-### Full-system audit
+### Audit đầy đủ
 
-- [README audit](outputs/docs/tv1/full-system-audit/README.md)
-- [Kế hoạch test](outputs/docs/tv1/full-system-audit/02-FULL-TEST-PLAN.md)
-- [Kết quả test](outputs/docs/tv1/full-system-audit/03-TEST-RESULTS.md)
-- [Audit RBAC](outputs/docs/tv1/full-system-audit/07-RBAC-AUDIT.md)
-- [Audit backup/restore](outputs/docs/tv1/full-system-audit/06-BACKUP-RESTORE-AUDIT.md)
-- [Đánh giá Hybrid Cloud](outputs/docs/tv1/full-system-audit/08-HYBRID-CLOUD-ASSESSMENT.md)
-- [Kết luận cuối](outputs/docs/tv1/full-system-audit/10-FINAL-VERDICT.md)
-- [Bằng chứng kiểm thử](outputs/docs/tv1/full-system-audit/11-TEST-EVIDENCE/README.md)
+Audit chi tiết, PDF, ảnh trình duyệt và các gói backup được lưu ở thư mục archive ngoài repository để tránh đưa dữ liệu vận hành/backup lên GitHub. Repository này giữ các tài liệu source, contract, test và handoff cần thiết để dựng lại hệ thống.
 
 ### Gói bàn giao
 
-- `outputs/source-tv1/`, `outputs/docs/tv1/` và các script `.py`/`.sh` là phần source và tài liệu được phép đưa lên Git.
-- Các gói `.zip`, database SQLite và `.pdf` trong `outputs/` chỉ là artefact bàn giao cục bộ; bị loại khỏi GitHub bởi `.gitignore` vì có dữ liệu backup, bằng chứng vận hành hoặc thông tin hạ tầng.
-- Khi nộp hồ sơ offline, dùng `outputs/minh-phat-tv1-ban-giao.zip`, `outputs/TV2-restore-test-20261118.zip`, `outputs/MinhPhat_Full_System_Audit_20261118.zip` và `outputs/bao-cao-hybrid-cloud-minh-phat-tv1.pdf` theo kênh riêng, không đưa vào repository công khai.
+- Source hiện tại nằm trực tiếp ở `backend/`, `assets/`, `deployment/`, `scripts/` và `tests/` của repository.
+- Các gói backup, database SQLite, PDF, screenshot và dependency cài sẵn được lưu ngoài project ở `/Users/nguyenquangdat/could-hydrid-archive-20261129/` và không đưa lên GitHub.
 
 ## Quy tắc bàn giao cuối
 
