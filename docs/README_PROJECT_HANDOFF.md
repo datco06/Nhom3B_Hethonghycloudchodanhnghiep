@@ -1,5 +1,7 @@
 # Hybrid Cloud Minh Phát
 
+> Bản bàn giao mở rộng được hợp nhất từ workspace audit. Source chạy hiện tại nằm trực tiếp ở `backend/`, `assets/`, `deployment/`, `scripts/` và `tests/` của repository này; các đường dẫn `outputs/source-tv1/` hoặc `/opt/...` bên dưới là snapshot/production reference dùng để đối chiếu, không phải thư mục runtime local.
+
 Nền tảng quản lý tồn kho và doanh thu cho doanh nghiệp giả định Minh Phát, được triển khai theo mô hình Hybrid Cloud:
 
 ```text
