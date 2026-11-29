@@ -1,0 +1,18 @@
+{
+  "name": "minh-phat-hybrid-cloud-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Buildless static enterprise Hybrid Cloud dashboard. Node is only for development checks.",
+  "scripts": {
+    "dev": ".venv/bin/python -m uvicorn backend.app:create_app --factory --host 127.0.0.1 --port 8080 --reload",
+    "dev:demo": "python3 scripts/serve_demo.py",
+    "test": "node --test tests/api-service.test.js",
+    "test:browser": "playwright test",
+    "test:server": ".venv/bin/python -m pytest -q",
+    "check": "node --check assets/js/app.js && node --check assets/js/api-service.js && node --check assets/js/charts.js && node --check assets/js/auth-service.js && node --check assets/js/users-view.js && node --check assets/js/permissions.js && .venv/bin/python -m compileall -q backend"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1"
+  }
+}

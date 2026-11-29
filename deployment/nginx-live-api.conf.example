@@ -1,0 +1,6 @@
+# RETIRED after the Authentication/RBAC upgrade.
+# Do not include the former Basic Auth -> On-Premises proxy.
+# It bypasses per-account authorization in the new gateway.
+# Use nginx-auth.conf.example instead: /api/* -> 127.0.0.1:8001.
+# The gateway checks the current session and permissions before calling
+# the fixed On-Premises endpoints over WireGuard. See docs/AUTH-RBAC.md.

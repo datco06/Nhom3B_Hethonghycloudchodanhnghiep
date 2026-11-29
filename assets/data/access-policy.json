@@ -1,0 +1,35 @@
+{
+  "permissions": [
+    { "code": "dashboard.view", "label": "Tổng quan hệ thống" },
+    { "code": "cloud.view", "label": "Hạ tầng Cloud" },
+    { "code": "topology.view", "label": "Sơ đồ Hybrid Cloud" },
+    { "code": "inventory.view", "label": "Quản lý tồn kho" },
+    { "code": "backup.view", "label": "Sao lưu & bảo mật" },
+    { "code": "monitoring.view", "label": "Giám sát hệ thống" },
+    { "code": "revenue.view", "label": "Xem báo cáo doanh thu" },
+    { "code": "sales.create", "label": "Tạo đơn bán hàng" },
+    { "code": "payments.manage", "label": "Xác nhận và hoàn tiền" },
+    { "code": "users.manage", "label": "Quản lý tài khoản và phân quyền" },
+    { "code": "inventory.edit", "label": "Nhập / xuất kho (ghi dữ liệu)" }
+  ],
+  "roles": [
+    { "id": "super_admin", "label": "Super Admin", "permissions": ["dashboard.view", "cloud.view", "topology.view", "inventory.view", "backup.view", "monitoring.view", "revenue.view", "sales.create", "payments.manage", "users.manage", "inventory.edit"] },
+    { "id": "it_admin", "label": "IT Admin", "permissions": ["cloud.view", "topology.view", "backup.view", "monitoring.view"] },
+    { "id": "director", "label": "Giám đốc", "permissions": ["dashboard.view", "inventory.view", "revenue.view"] },
+    { "id": "warehouse", "label": "Nhân viên kho", "permissions": ["inventory.view"] },
+    { "id": "accountant", "label": "Kế toán", "permissions": ["dashboard.view", "revenue.view", "payments.manage"] },
+    { "id": "sales", "label": "Kinh doanh", "permissions": ["dashboard.view", "inventory.view", "sales.create"] },
+    { "id": "custom", "label": "Tùy chỉnh", "permissions": [] }
+  ],
+  "pages": [
+    { "id": "overview", "permission": "dashboard.view", "label": "Tổng quan hệ thống", "icon": "layout-dashboard", "eyebrow": "TỔNG QUAN", "title": "Tổng quan hệ thống", "description": "Toàn cảnh hạ tầng, kết nối và dữ liệu doanh nghiệp của bạn." },
+    { "id": "cloud", "permission": "cloud.view", "label": "Hạ tầng Cloud", "icon": "cloud", "eyebrow": "HẠ TẦNG", "title": "Hạ tầng Cloud", "description": "Môi trường AWS và các dịch vụ triển khai tại Minh Phát." },
+    { "id": "topology", "permission": "topology.view", "label": "Sơ đồ Hybrid Cloud", "icon": "workflow", "eyebrow": "KIẾN TRÚC", "title": "Sơ đồ Hybrid Cloud", "description": "Một hệ thống kết nối. Dữ liệu nghiệp vụ luôn ở lại doanh nghiệp." },
+    { "id": "inventory", "permission": "inventory.view", "label": "Quản lý tồn kho", "icon": "package", "eyebrow": "DỮ LIỆU NGHIỆP VỤ", "title": "Quản lý tồn kho", "description": "Theo dõi sản phẩm và số lượng tồn kho từ máy chủ On-Premises." },
+    { "id": "sales", "permission": "sales.create", "label": "Đơn bán hàng", "icon": "receipt-text", "eyebrow": "KINH DOANH", "title": "Đơn bán hàng", "description": "Tạo đơn bán hàng độc lập với nghiệp vụ xuất kho." },
+    { "id": "revenue", "permission": "revenue.view", "label": "Báo cáo doanh thu", "icon": "chart-no-axes-combined", "eyebrow": "TÀI CHÍNH", "title": "Báo cáo doanh thu", "description": "Phân biệt giá trị đơn, doanh thu ghi nhận và tiền thực thu." },
+    { "id": "security", "permission": "backup.view", "label": "Sao lưu & bảo mật", "icon": "shield-check", "eyebrow": "AN TOÀN DỮ LIỆU", "title": "Sao lưu & bảo mật", "description": "Chính sách bảo vệ, sao lưu và khôi phục dữ liệu doanh nghiệp." },
+    { "id": "monitoring", "permission": "monitoring.view", "label": "Giám sát hệ thống", "icon": "activity", "eyebrow": "VẬN HÀNH", "title": "Giám sát hệ thống", "description": "Theo dõi tài nguyên, lưu lượng và trạng thái các dịch vụ." },
+    { "id": "users", "permission": "users.manage", "label": "Quản lý tài khoản", "icon": "users-round", "eyebrow": "QUẢN TRỊ TRUY CẬP", "title": "Quản lý tài khoản", "description": "Cấp quyền theo từng tài khoản. Chỉ quyền được cấp rõ ràng mới có hiệu lực." }
+  ]
+}

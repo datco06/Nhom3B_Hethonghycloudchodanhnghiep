@@ -1,0 +1,26 @@
+[Unit]
+Description=Minh Phat Authentication and RBAC Gateway
+After=network.target
+
+[Service]
+Type=simple
+User=minhphat
+Group=minhphat
+WorkingDirectory=/opt/minh-phat
+EnvironmentFile=/etc/minh-phat-auth.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/minh-phat/.venv/bin/python -m uvicorn backend.app:create_app --factory --host 127.0.0.1 --port 8001 --workers 1 --proxy-headers --forwarded-allow-ips 127.0.0.1 --limit-concurrency 32
+Restart=on-failure
+RestartSec=3
+UMask=0077
+StateDirectory=minh-phat-auth
+StateDirectoryMode=0700
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/minh-phat-auth
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+
+[Install]
+WantedBy=multi-user.target
